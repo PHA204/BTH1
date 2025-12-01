@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420969829825",
+    "project_id": "noidung3-13f9b",
+    "storage_bucket": "noidung3-13f9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420969829825:android:23632e750814b05661cb40",
+        "android_client_info": {
+          "package_name": "com.example.noidung3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOPtamemVXzkzNRPAiQwfygE6shsahr7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
